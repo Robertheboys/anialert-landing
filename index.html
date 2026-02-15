@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AniAlert — Alertas de Anime por WhatsApp 🔔</title>
+  <meta name="description" content="Recibe alertas instantáneas por WhatsApp cuando salga un nuevo episodio de tu anime favorito. Gratis, sin apps, directo a tu chat.">
+  <meta property="og:title" content="AniAlert — Nunca más te pierdas un episodio">
+  <meta property="og:description" content="Alertas de anime por WhatsApp. Gratis. Sin instalar nada.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Floating particles background -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🔔</span>
+        <span class="logo-text">Ani<span class="logo-accent">Alert</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#como-funciona">Cómo Funciona</a>
+        <a href="#precios">Precios</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cta-final" class="nav-cta">Empezar Gratis</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge-dot"></span>
+        <span>Primer servicio en español vía WhatsApp</span>
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        Nunca más te pierdas<br>
+        <span class="gradient-text">un episodio</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-up delay-2">
+        Recibe alertas instantáneas por WhatsApp cuando salga un nuevo episodio de tu anime favorito. <strong>Gratis</strong>, sin instalar nada, directo a tu chat.
+      </p>
+      <div class="hero-actions animate-fade-up delay-3">
+        <a href="https://wa.me/51TUNUMERO?text=Hola!%20Quiero%20recibir%20alertas%20de%20anime%20🎌" target="_blank" class="btn btn-primary btn-lg">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Empezar por WhatsApp
+        </a>
+        <a href="#como-funciona" class="btn btn-ghost btn-lg">
+          Ver cómo funciona ↓
+        </a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-4">
+        <div class="stat">
+          <span class="stat-number">3</span>
+          <span class="stat-label">series gratis</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">0</span>
+          <span class="stat-label">apps que instalar</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">⚡</span>
+          <span class="stat-label">alerta instantánea</span>
+        </div>
+      </div>
+    </div>
+    <!-- Floating anime notification mockup -->
+    <div class="hero-mockup animate-float">
+      <div class="mockup-notification">
+        <div class="notif-header">
+          <span class="notif-avatar">🔔</span>
+          <span class="notif-name">AniAlert</span>
+          <span class="notif-time">ahora</span>
+        </div>
+        <div class="notif-body">
+          <p>🔔 ¡Nuevo episodio de <strong>Solo Leveling S2</strong>!</p>
+          <p class="notif-detail">📺 Episodio 7 — ya disponible</p>
+          <p class="notif-detail">⚡ Fuentes: Crunchyroll</p>
+        </div>
+      </div>
+      <div class="mockup-notification mockup-2">
+        <div class="notif-header">
+          <span class="notif-avatar">🔔</span>
+          <span class="notif-name">AniAlert</span>
+          <span class="notif-time">hace 2h</span>
+        </div>
+        <div class="notif-body">
+          <p>🎌 <strong>Jujutsu Kaisen</strong> confirma Temporada 3</p>
+          <p class="notif-detail">📅 Estreno: Octubre 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem / Solution -->
+  <section class="problem-section">
+    <div class="container">
+      <div class="problem-grid">
+        <div class="problem-card animate-slide-left">
+          <div class="problem-icon">😤</div>
+          <h3>El problema</h3>
+          <ul class="problem-list">
+            <li>Revisar 5 sitios distintos para ver si salió tu episodio</li>
+            <li>Enterarte por spoilers en redes que ya salió hace horas</li>
+            <li>Olvidar en qué día sale cada serie que sigues</li>
+            <li>Instalar apps de tracking que nunca abres</li>
+          </ul>
+        </div>
+        <div class="solution-card animate-slide-right">
+          <div class="solution-icon">✨</div>
+          <h3>La solución</h3>
+          <ul class="solution-list">
+            <li><span class="check">✅</span> Un mensaje de WhatsApp cuando sale tu episodio</li>
+            <li><span class="check">✅</span> Te enteras antes que nadie, sin revisar nada</li>
+            <li><span class="check">✅</span> Solo alertas de las series que TÚ elegiste</li>
+            <li><span class="check">✅</span> Sin instalar apps, sin crear cuentas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="como-funciona">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-tag">Así de fácil</span>
+        <h2>¿Cómo funciona?</h2>
+        <p>3 pasos. 2 minutos. Cero complicaciones.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card animate-fade-up delay-1">
+          <div class="step-number">01</div>
+          <div class="step-icon">💬</div>
+          <h3>Escríbenos por WhatsApp</h3>
+          <p>Un mensaje y ya estás dentro. Nuestro bot te guía en segundos.</p>
+        </div>
+        <div class="step-connector animate-fade-up delay-2">
+          <svg width="40" height="24" viewBox="0 0 40 24"><path d="M0 12h36M36 12l-8-8M36 12l-8 8" stroke="#00D4FF" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="step-card animate-fade-up delay-2">
+          <div class="step-number">02</div>
+          <div class="step-icon">🎌</div>
+          <h3>Elige tus series</h3>
+          <p>Dinos qué anime estás viendo y nosotros hacemos el tracking.</p>
+        </div>
+        <div class="step-connector animate-fade-up delay-3">
+          <svg width="40" height="24" viewBox="0 0 40 24"><path d="M0 12h36M36 12l-8-8M36 12l-8 8" stroke="#00D4FF" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="step-card animate-fade-up delay-3">
+          <div class="step-number">03</div>
+          <div class="step-icon">🔔</div>
+          <h3>Recibe alertas</h3>
+          <p>Cuando salga un episodio nuevo, te avisamos al toque por WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anime showcase ticker tape -->
+  <div class="anime-ticker">
+    <div class="ticker-track">
+      <div class="ticker-content">
+        <span class="ticker-item">Solo Leveling</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Jujutsu Kaisen</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">One Piece</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Dragon Ball Daima</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Demon Slayer</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">My Hero Academia</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Attack on Titan</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Chainsaw Man</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Spy x Family</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Dandadan</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Bleach</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Naruto</span>
+        <span class="ticker-dot">⚡</span>
+      </div>
+      <div class="ticker-content" aria-hidden="true">
+        <span class="ticker-item">Solo Leveling</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Jujutsu Kaisen</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">One Piece</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Dragon Ball Daima</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Demon Slayer</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">My Hero Academia</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Attack on Titan</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Chainsaw Man</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Spy x Family</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Dandadan</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Bleach</span>
+        <span class="ticker-dot">⚡</span>
+        <span class="ticker-item">Naruto</span>
+        <span class="ticker-dot">⚡</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="precios">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-tag">Planes</span>
+        <h2>Elige tu plan</h2>
+        <p>Empieza gratis. Actualiza cuando quieras. Cancela sin dramas.</p>
+      </div>
+      <div class="pricing-grid">
+        <!-- FREE Plan -->
+        <div class="price-card animate-fade-up delay-1">
+          <div class="price-plan-tag tag-free">🆓 FREE</div>
+          <div class="price-amount">
+            <span class="price-currency">$</span>
+            <span class="price-value">0</span>
+          </div>
+          <p class="price-period">gratis por siempre</p>
+          <ul class="price-features">
+            <li><span class="feat-check">✅</span> Sigue hasta <strong>3 series</strong></li>
+            <li><span class="feat-check">✅</span> Alertas de episodios nuevos</li>
+            <li><span class="feat-check">✅</span> Alertas de películas anime</li>
+            <li class="feat-disabled"><span class="feat-x">—</span> Alertas de nuevas temporadas</li>
+            <li class="feat-disabled"><span class="feat-x">—</span> Prioridad de envío</li>
+          </ul>
+          <a href="https://wa.me/51TUNUMERO?text=Quiero%20el%20plan%20FREE%20de%20AniAlert%20🎌" target="_blank" class="btn btn-outline btn-block">
+            Empezar gratis
+          </a>
+        </div>
+
+        <!-- PRO Plan -->
+        <div class="price-card price-card-featured animate-fade-up delay-2">
+          <div class="price-popular">⭐ Más popular</div>
+          <div class="price-plan-tag tag-pro">⭐ PRO</div>
+          <div class="price-amount">
+            <span class="price-currency">S/</span>
+            <span class="price-value">5.90</span>
+          </div>
+          <p class="price-period">por mes</p>
+          <ul class="price-features">
+            <li><span class="feat-check">✅</span> Sigue hasta <strong>15 series</strong></li>
+            <li><span class="feat-check">✅</span> Alertas de episodios nuevos</li>
+            <li><span class="feat-check">✅</span> Alertas de películas anime</li>
+            <li><span class="feat-check">✅</span> Alertas de <strong>nuevas temporadas</strong></li>
+            <li><span class="feat-check">✅</span> <strong>Envío prioritario</strong></li>
+          </ul>
+          <a href="https://wa.me/51TUNUMERO?text=Quiero%20el%20plan%20PRO%20de%20AniAlert%20⭐" target="_blank" class="btn btn-primary btn-block">
+            Obtener PRO
+          </a>
+          <p class="price-note">Menos que un café ☕</p>
+        </div>
+
+        <!-- OTAKU Plan -->
+        <div class="price-card animate-fade-up delay-3">
+          <div class="price-plan-tag tag-otaku">💎 OTAKU</div>
+          <div class="price-amount">
+            <span class="price-currency">S/</span>
+            <span class="price-value">12.90</span>
+          </div>
+          <p class="price-period">por mes</p>
+          <ul class="price-features">
+            <li><span class="feat-check">✅</span> Series <strong>ilimitadas</strong></li>
+            <li><span class="feat-check">✅</span> Todo lo de PRO</li>
+            <li><span class="feat-check">✅</span> Envío con <strong>máxima prioridad</strong></li>
+            <li><span class="feat-check">✅</span> Manga alerts <span class="coming-soon">pronto</span></li>
+            <li><span class="feat-check">✅</span> Recomendaciones IA <span class="coming-soon">pronto</span></li>
+            <li><span class="feat-check">✅</span> <strong>Soporte prioritario</strong></li>
+          </ul>
+          <a href="https://wa.me/51TUNUMERO?text=Quiero%20el%20plan%20OTAKU%20de%20AniAlert%20💎" target="_blank" class="btn btn-cyan btn-block">
+            Ir Otaku 💎
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof / Trust -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-grid animate-fade-up">
+        <div class="trust-item">
+          <div class="trust-icon">🔒</div>
+          <h4>Sin spam</h4>
+          <p>Solo te notificamos de lo que TÚ pediste. Cero basura.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">📱</div>
+          <h4>Solo WhatsApp</h4>
+          <p>Sin apps que instalar ni cuentas que crear. Usas lo que ya tienes.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">⚡</div>
+          <h4>Instantáneo</h4>
+          <p>La alerta llega segundos después del estreno. Antes que los spoilers.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🚫</div>
+          <h4>Cancela cuando quieras</h4>
+          <p>Un mensaje y listo. Sin contratos, sin letra chica, sin complicaciones.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-tag">Preguntas</span>
+        <h2>FAQ</h2>
+        <p>Las dudas más comunes resueltas en 1 minuto.</p>
+      </div>
+      <div class="faq-list animate-fade-up">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Es realmente gratis?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, 100% gratis. El plan FREE te deja seguir 3 series y recibir alertas de episodios y películas sin pagar nada, para siempre. No pedimos tarjeta.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Cómo saben cuándo sale un episodio?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Usamos las mejores APIs de anime del mundo (MyAnimeList, AniList) que trackean los horarios de emisión en tiempo real. Cuando detectamos que salió un episodio nuevo, te notificamos en segundos.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Puedo cancelar cuando quiera?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, al toque. Solo escríbenos "cancelar" por WhatsApp y listo. Sin preguntas, sin procesos, sin cargos extra. Tu plan vuelve a FREE automáticamente.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Y si mi serie se pone en pausa o termina?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No te preocupes. Si una serie no tiene episodios nuevos, simplemente no enviamos alertas. No te cobramos por series en pausa. Cuando vuelva, retomamos las alertas.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Es seguro? ¿Van a vender mis datos?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Jamás. Solo guardamos tu número y tus series. No vendemos datos, no hacemos spam, no compartimos tu info con nadie. Punto.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿En qué países funciona?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Donde haya WhatsApp, funciona AniAlert. Empezamos en Perú pero servimos a toda LATAM. Los precios están en soles peruanos pero aceptamos pagos de cualquier país.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta" id="cta-final">
+    <div class="container">
+      <div class="cta-content animate-fade-up">
+        <h2>¿Listo para no perderte<br>ni un episodio más?</h2>
+        <p>Únete gratis en 30 segundos. Solo necesitas WhatsApp.</p>
+        <a href="https://wa.me/51TUNUMERO?text=Hola!%20Quiero%20recibir%20alertas%20de%20anime%20🎌" target="_blank" class="btn btn-primary btn-xl">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Empezar Gratis por WhatsApp
+        </a>
+        <p class="cta-note">Sin tarjeta · Sin apps · Cancela cuando quieras</p>
+      </div>
+    </div>
+    <div class="cta-glow"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">🔔</span>
+        <span class="logo-text">Ani<span class="logo-accent">Alert</span></span>
+        <p class="footer-tagline">Tu calendario de anime, pero automático y en WhatsApp.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Producto</h4>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#precios">Precios</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="https://wa.me/51TUNUMERO" target="_blank">WhatsApp</a>
+          <a href="mailto:hola@anialert.app">hola@anialert.app</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AniAlert. Hecho con ⚡ por <a href="https://bitsblaze.com" target="_blank">BitsBlaze</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
